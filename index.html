@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EletroTécnica Centro Oeste | Rebobinamento e manutenção de motores elétricos</title>
+<meta name="description" content="Rebobinamento e manutenção em motores elétricos, bombas submersíveis, restauração e pintura de motores, peças e serviços. Rondonópolis-MT.">
+<meta name="theme-color" content="#00005f">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EletroTécnica Centro Oeste">
+<meta property="og:description" content="Rebobinamento e manutenção em motores elétricos, bombas submersíveis e restauração de motores. Rondonópolis-MT.">
+<meta property="og:image" content="https://raw.githubusercontent.com/pauloddev/eletrotecnicacentrooeste/main/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/pauloddev/eletrotecnicacentrooeste/main/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--navy:#00005f;--navy2:#0a0a7a;--amber:#ffae00;--amber2:#ff9500;--bg:#f3f4f8;--ink:#12123a;--mut:#5d5f7a}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:#dfe2ea;color:var(--ink);min-height:100vh;display:flex;justify-content:center}
+.app{width:100%;max-width:460px;background:var(--bg);min-height:100vh;position:relative;overflow:hidden;box-shadow:0 0 60px rgba(0,0,40,.25)}
+svg.i{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-.125em}
+a{color:inherit;text-decoration:none}
+
+/* hero */
+.hz{height:8px;background:repeating-linear-gradient(-45deg,var(--amber) 0 14px,#111 14px 28px)}
+.hero{position:relative;height:330px;background:#0b0b2a url(assets/hero.jpg) center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,95,.0) 35%,rgba(0,0,95,.55) 75%,var(--bg) 100%)}
+.badge{position:relative;z-index:2;width:136px;height:136px;margin:-86px auto 0;border-radius:50%;background:#fff;padding:5px;box-shadow:0 10px 30px rgba(0,0,95,.35),0 0 0 4px var(--amber)}
+.badge img{width:100%;height:100%;border-radius:50%;display:block}
+.name{text-align:center;padding:16px 22px 0}
+.name h1{font-family:Rajdhani,sans-serif;font-weight:700;font-size:2.35rem;line-height:1;color:var(--navy);letter-spacing:.5px}
+.name h1 b{color:var(--amber2)}
+.name .sub{display:inline-block;margin-top:6px;font-family:Rajdhani,sans-serif;font-weight:600;letter-spacing:.42em;font-size:.95rem;color:var(--navy);padding-left:.42em}
+.name p{margin-top:10px;font-size:.92rem;color:var(--mut);line-height:1.45}
+.st{display:inline-flex;align-items:center;gap:7px;margin-top:12px;font-size:.78rem;font-weight:600;padding:6px 13px;border-radius:99px;background:#e6e7f1;color:var(--mut)}
+.st:before{content:"";width:8px;height:8px;border-radius:50%;background:#9a9bb5}
+.st.on{background:#dff6e6;color:#14753a}.st.on:before{background:#1db954;box-shadow:0 0 0 4px rgba(29,185,84,.2)}
+
+/* actions */
+.act{padding:18px 20px 0}
+.wab{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:17px 18px;border-radius:14px;background:linear-gradient(180deg,#ffc01f,var(--amber));color:var(--navy);font-family:Rajdhani,sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.5px;box-shadow:0 8px 20px rgba(255,150,0,.35),inset 0 -3px 0 rgba(0,0,95,.18);transition:transform .15s}
+.wab:active{transform:scale(.98)}
+.wab svg{font-size:1.5em}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.sq{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:15px 6px;border-radius:14px;background:var(--navy);color:#fff;font-size:.78rem;font-weight:600;box-shadow:0 6px 14px rgba(0,0,95,.22);transition:transform .15s}
+.sq:active{transform:scale(.97)}
+.sq svg{font-size:1.55rem;color:var(--amber)}
+
+/* hover: cresce 5% e inverte cores */
+.wab,.sq,.ad .b,.ml{transition:transform .2s ease,background .2s ease,color .2s ease,box-shadow .2s ease}
+@media(hover:hover){
+  .wab:hover,.sq:hover,.ad .b:hover,.ml:hover{transform:scale(1.05)}
+  .wab:hover{background:var(--navy);color:var(--amber);box-shadow:0 10px 24px rgba(0,0,95,.4),inset 0 -3px 0 rgba(255,174,0,.35)}
+  .sq:hover{background:#fff;color:var(--navy);box-shadow:0 8px 18px rgba(0,0,95,.25),inset 0 0 0 2px var(--navy)}
+  .sq:hover svg{color:var(--amber2)}
+  .ad .b:hover{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+  .ad .b:hover svg{color:var(--amber2)}
+  .ml:hover{background:var(--navy);color:#fff}
+  .ml:hover svg{color:var(--amber)}
+}
+.sq svg,.ad .b svg,.ml svg{transition:color .2s}
+
+/* sections */
+section{padding:30px 20px 0}
+h2{font-family:Rajdhani,sans-serif;font-weight:700;font-size:1.5rem;color:var(--navy);letter-spacing:.5px;display:flex;align-items:center;gap:10px;margin-bottom:14px;text-transform:uppercase}
+h2:after{content:"";flex:1;height:3px;background:repeating-linear-gradient(-45deg,var(--amber) 0 6px,transparent 6px 12px);border-radius:2px}
+.sv{display:flex;flex-direction:column;gap:10px}
+.sv li{list-style:none;display:flex;align-items:center;gap:14px;background:#fff;border-radius:14px;padding:14px 16px;border-left:5px solid var(--amber);box-shadow:0 3px 10px rgba(0,0,95,.07);font-weight:600;font-size:.95rem;line-height:1.3;color:var(--navy)}
+.sv .ic{flex:none;width:42px;height:42px;border-radius:11px;background:var(--navy);color:var(--amber);display:grid;place-items:center;font-size:1.4rem}
+
+/* carousel */
+.car{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:14px 0 16px;scrollbar-width:none;align-items:center}
+.car::-webkit-scrollbar{display:none}
+.vc{flex:none;width:62%;scroll-snap-align:center;will-change:transform,filter;transform-origin:center;cursor:pointer;border-radius:16px;overflow:hidden;background:#0b0b2a;aspect-ratio:4/5;position:relative;box-shadow:0 8px 20px rgba(0,0,95,.25);border:3px solid #fff}
+.vc video{width:100%;height:100%;object-fit:cover;display:block}
+.vc .pp{position:absolute;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:rgba(0,0,95,.75);color:#fff;display:grid;place-items:center;font-size:1rem;pointer-events:none;opacity:0;transition:opacity .2s}
+.vc.paused .pp{opacity:1}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#c4c6d8;transition:.2s}
+.dots i.on{width:22px;border-radius:4px;background:var(--amber2)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;border:3px solid #fff;box-shadow:0 5px 14px rgba(0,0,95,.18)}
+
+/* hours */
+.hrs{background:var(--navy);color:#fff;border-radius:18px;padding:20px 20px 14px;position:relative;overflow:hidden}
+.hrs:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--amber) 0 12px,#111 12px 24px)}
+.hrs h2{color:#fff;margin-top:6px}
+.hrs h2:after{opacity:.9}
+.hrs .r{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.92rem;color:rgba(255,255,255,.7)}
+.hrs .r:last-child{border:0}
+.hrs .r.today{color:#fff;font-weight:700}
+.hrs .r.today span:first-child:after{content:" · hoje";color:var(--amber);font-weight:600}
+.hrs .r.cl span:last-child{color:#ff8a8a}
+
+/* address */
+.ad{background:#fff;border-radius:16px;padding:18px;box-shadow:0 3px 10px rgba(0,0,95,.07)}
+.ad p{font-weight:600;color:var(--navy);line-height:1.5;display:flex;gap:10px}
+.ad p svg{flex:none;font-size:1.4rem;color:var(--amber2);margin-top:2px}
+.ad .b{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:13px;border-radius:12px;background:var(--navy);color:#fff;font-weight:700;font-size:.95rem}
+.ad .b svg{color:var(--amber)}
+.ml{display:flex;align-items:center;gap:10px;margin-top:10px;padding:14px 16px;border-radius:14px;background:#fff;font-weight:600;font-size:.92rem;color:var(--navy);box-shadow:0 3px 10px rgba(0,0,95,.07);word-break:break-all}
+.ml svg{flex:none;font-size:1.3rem;color:var(--amber2)}
+
+footer{margin-top:34px;padding:22px 20px 30px;text-align:center;font-size:.82rem;color:var(--mut);border-top:1px solid #d9dbe8}
+footer b a{color:var(--amber2);font-weight:800}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="s-wa" viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2zm5.8 14.15c-.25.7-1.45 1.33-2 1.4-.52.07-1.17.1-1.88-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.9-4.27-5.05-4.47-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.18 1.42z"/></symbol>
+<symbol id="s-ig" viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></symbol>
+<symbol id="s-ml" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.7zM5.4 7 12 11.6 18.6 7z"/></symbol>
+<symbol id="s-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 4.5A2.5 2.5 0 1 0 12 11.5 2.5 2.5 0 0 0 12 6.5z"/></symbol>
+<symbol id="s-coil" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm0 2a7 7 0 1 1 0 14 7 7 0 0 1 0-14zm0 2.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zm0 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/></symbol>
+<symbol id="s-pump" viewBox="0 0 24 24"><path d="M11 2h2v3h3v2h-3v2.1a6 6 0 0 1 4 5.6V16h2v2h-2v2a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-2H5v-2h2v-1.3a6 6 0 0 1 4-5.6V7H8V5h3zm-2 9.6V20h6v-8.4A4 4 0 0 0 12 9a4 4 0 0 0-3 2.6zM10 14h4v2h-4z"/></symbol>
+<symbol id="s-brush" viewBox="0 0 24 24"><path d="M4 3h13a1 1 0 0 1 1 1v3h2a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-8v3h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1v-3a1 1 0 0 1 1-1h8V9h-2v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v4h11V5z"/></symbol>
+<symbol id="s-gear" viewBox="0 0 24 24"><path d="M10.5 2h3l.5 2.6a7.5 7.5 0 0 1 1.9 1.1l2.5-.9 1.5 2.6-2 1.7a7.6 7.6 0 0 1 0 2.2l2 1.7-1.5 2.6-2.5-.9a7.5 7.5 0 0 1-1.9 1.1L13.5 20h-3l-.5-2.6a7.5 7.5 0 0 1-1.9-1.1l-2.5.9-1.5-2.6 2-1.7a7.6 7.6 0 0 1 0-2.2l-2-1.7 1.5-2.6 2.5.9A7.5 7.5 0 0 1 10 4.6zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+<symbol id="s-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+</defs>
+</svg>
+
+<main class="app">
+  <div class="hz"></div>
+  <div class="hero" role="img" aria-label="Fachada da EletroTécnica Centro Oeste"></div>
+  <div class="badge"><img src="assets/badge.png" alt="EletroTécnica Centro Oeste" width="136" height="136"></div>
+
+  <div class="name">
+    <h1>Eletro<b>Técnica</b></h1>
+    <span class="sub">CENTRO OESTE</span>
+    <p>Rebobinamento e manutenção em motores elétricos · Rondonópolis-MT</p>
+    <span class="st" id="st">Verificando horário…</span>
+  </div>
+
+  <div class="act">
+    <a class="wab" id="wab" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#s-wa"/></svg>Chamar no WhatsApp</a>
+    <div class="g3">
+      <a class="sq" href="https://www.instagram.com/eletrotecnicacentrooesteroomt/" target="_blank" rel="noopener"><svg class="i"><use href="#s-ig"/></svg>Instagram</a>
+      <a class="sq" href="mailto:eletrotecnicacentrooeste@outlook.com"><svg class="i"><use href="#s-ml"/></svg>E-mail</a>
+      <a class="sq" href="https://www.google.com/maps/search/?api=1&query=R.+Bar%C3%A3o+do+Rio+Branco%2C+5737%2C+Jardim+do+Parque+II%2C+Rondon%C3%B3polis+-+MT%2C+78711-088" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Como chegar</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>Serviços</h2>
+    <ul class="sv">
+      <li><span class="ic"><svg class="i"><use href="#s-coil"/></svg></span>Rebobinamento em motores elétricos</li>
+      <li><span class="ic"><svg class="i"><use href="#s-gear"/></svg></span>Manutenção em motores elétricos</li>
+      <li><span class="ic"><svg class="i"><use href="#s-pump"/></svg></span>Manutenção em bombas submersíveis</li>
+      <li><span class="ic"><svg class="i"><use href="#s-brush"/></svg></span>Restauração e pintura de motores</li>
+      <li><span class="ic"><svg class="i"><use href="#s-gear"/></svg></span>Peças e serviços</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Nosso trabalho</h2>
+    <div class="car" id="car">
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v1.jpg" data-src="assets/v/v1.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v2.jpg" data-src="assets/v/v2.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v3.jpg" data-src="assets/v/v3.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v4.jpg" data-src="assets/v/v4.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v5.jpg" data-src="assets/v/v5.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v6.jpg" data-src="assets/v/v6.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v7.jpg" data-src="assets/v/v7.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v8.jpg" data-src="assets/v/v8.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+      <div class="vc"><video muted loop playsinline preload="none" poster="assets/v/v9.jpg" data-src="assets/v/v9.mp4"></video><span class="pp"><svg class="i"><use href="#s-play"/></svg></span></div>
+    </div>
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <section>
+    <h2>Na oficina</h2>
+    <div class="gal">
+      <img src="assets/g1.jpg" alt="Caixa de ligação de motor restaurada" loading="lazy">
+      <img src="assets/g2.jpg" alt="Bomba pintada em verde" loading="lazy">
+      <img src="assets/g3.jpg" alt="Extratores e ferramentas da oficina" loading="lazy">
+      <img src="assets/g4.jpg" alt="Motor elétrico restaurado" loading="lazy">
+      <img src="assets/g5.jpg" alt="Estator rebobinado" loading="lazy">
+      <img src="assets/g6.jpg" alt="Montagem de painel elétrico" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <div class="hrs">
+      <h2>Horário</h2>
+      <div id="hrs"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Onde estamos</h2>
+    <div class="ad">
+      <p><svg class="i"><use href="#s-pin"/></svg><span>R. Barão do Rio Branco, 5737<br>Jardim do Parque II, Rondonópolis&nbsp;-&nbsp;MT<br>CEP 78711-088</span></p>
+      <a class="b" href="https://www.google.com/maps/search/?api=1&query=R.+Bar%C3%A3o+do+Rio+Branco%2C+5737%2C+Jardim+do+Parque+II%2C+Rondon%C3%B3polis+-+MT%2C+78711-088" target="_blank" rel="noopener"><svg class="i"><use href="#s-pin"/></svg>Como chegar</a>
+    </div>
+    <a class="ml" href="mailto:eletrotecnicacentrooeste@outlook.com"><svg class="i"><use href="#s-ml"/></svg>eletrotecnicacentrooeste@outlook.com</a>
+  </section>
+
+  <footer>© EletroTécnica Centro Oeste<br>
+    <b><a href="https://wa.me/5513996884284" target="_blank" rel="noopener">Página criada por Logotop Design</a></b>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var NUM='5566992167550';
+  var msg='Olá! Vim pela página da EletroTécnica Centro Oeste e gostaria de um orçamento.';
+  document.getElementById('wab').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
+
+  // horário (Rondonópolis-MT = UTC-4)
+  var D=[['domingo',null],['segunda-feira',[420,1050]],['terça-feira',[420,1050]],['quarta-feira',[420,1050]],['quinta-feira',[420,1050]],['sexta-feira',[420,1050]],['sábado',null]];
+  var order=[1,2,3,4,5,6,0];
+  var now=new Date(Date.now()-4*3600e3);
+  var day=now.getUTCDay(), min=now.getUTCHours()*60+now.getUTCMinutes();
+  function f(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm}
+  var html='';
+  order.forEach(function(d){
+    var r=D[d][1];
+    html+='<div class="r'+(d===day?' today':'')+(r?'':' cl')+'"><span>'+D[d][0]+'</span><span>'+(r?f(r[0])+' - '+f(r[1]):'Fechado')+'</span></div>';
+  });
+  document.getElementById('hrs').innerHTML=html;
+  var st=document.getElementById('st'),t=D[day][1];
+  if(t&&min>=t[0]&&min<t[1]){st.className='st on';st.textContent='Aberto agora · fecha às '+f(t[1])}
+  else{
+    var open=null;
+    for(var i=0;i<7;i++){var d2=(day+i)%7,r2=D[d2][1];if(r2&&(i>0||min<r2[0])){open={i:i,d:d2,r:r2};break}}
+    st.className='st';
+    st.textContent=open?('Fechado · abre '+(open.i===0?'hoje':open.i===1?'amanhã':D[open.d][0])+' às '+f(open.r[0])):'Fechado';
+  }
+
+  // carrossel de vídeos: o da vez no centro, laterais com desfoque
+  var car=document.getElementById('car'),cards=[].slice.call(car.children),dots=document.getElementById('dots');
+  cards.forEach(function(){dots.appendChild(document.createElement('i'))});
+  function setDot(i){[].forEach.call(dots.children,function(d,k){d.className=k===i?'on':''})}
+  function load(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src}}
+  var cur=-1;
+  function play(c){var v=c.querySelector('video');load(v);var p=v.play();if(p&&p.catch)p.catch(function(){});c.classList.remove('paused')}
+  function size(){
+    var W=car.clientWidth,cw=Math.round(W*.62),pad=(W-cw)/2;
+    car.style.paddingLeft=car.style.paddingRight=pad+'px';
+    cards.forEach(function(c){c.style.width=cw+'px'});
+  }
+  var tick=false;
+  function fx(){
+    tick=false;
+    var mid=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9,w=cards[0].offsetWidth+10;
+    cards.forEach(function(c,i){
+      var d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid),k=Math.min(d/w,1);
+      c.style.transform='scale('+(1-.12*k)+')';
+      c.style.filter='blur('+(4*k).toFixed(2)+'px)';
+      c.style.opacity=(1-.3*k).toFixed(2);
+      if(d<bd){bd=d;best=i}
+    });
+    if(best!==cur){
+      cur=best;setDot(best);
+      cards.forEach(function(c,i){if(i!==best)c.querySelector('video').pause()});
+      if(cards[best+1])load(cards[best+1].querySelector('video'));
+      play(cards[best]);
+    }
+  }
+  function req(){if(!tick){tick=true;requestAnimationFrame(fx)}}
+  car.addEventListener('scroll',req,{passive:true});
+  window.addEventListener('resize',function(){size();req()});
+  size();fx();
+  cards.forEach(function(c,i){
+    c.addEventListener('click',function(){
+      if(i!==cur){c.scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});return}
+      var v=c.querySelector('video');
+      if(v.paused){play(c)}else{v.pause();c.classList.add('paused')}
+    });
+  });
+})();
+</script>
+</body>
+</html>
